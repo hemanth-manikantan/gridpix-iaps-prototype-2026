@@ -294,7 +294,7 @@ DataTake_2026-10-21_18-25-42,W30-F11,ArDME8020_1.2bar_1cm,160/40,1421,440,510,NA
 DataTake_2026-10-21_18-31-06,W30-F11,ArDME8020_1.2bar_1cm,160/40,1421,440,510,NA,NA,1710,5.89,MultiScan,Config174,Fe 55 AN7258,0,NA,300,0.5,TRUE,
 DataTake_2026-10-23_12-05-04,W30-F11,ArDME8020_1.2bar_1cm,160/40,1421,430,580,NA,NA,1580,5.89,GhostScan,Ghost01,Fe 55 AN7258,FALSE,NA,600,0.002,TRUE,
 DataTake_2026-10-23_12-18-17,W30-F11,ArDME8020_1.2bar_1cm,160/40,1421,430,580,NA,NA,1580,5.89,GhostScan,Ghost02,Fe 55 AN7258,FALSE,NA,7200,1,TRUE,
-DataTake_2026-10-23_14-55-15,W30-F11,ArDME8020_1.2bar_1cm,160/40,1421,430,580,NA,NA,1580,5.89,GhostScan,Ghost03,GF-109-D-2474111,FALSE,NA,7200,15.1,TRUE,
+DataTake_2026-10-23_14-55-15,W30-F11,ArDME8020_1.2bar_1cm,160/40,1421,430,580,NA,NA,1580,22.1,GhostScan,Ghost03,GF-109-D-2474111,FALSE,NA,7200,15.1,TRUE,
 DataTake_2026-10-26_11-20-02,W30-F11,ArDME8020_1.2bar_1cm,160/40,1421,460,580,NA,NA,1580,5.89,GridCoincd,GridCoincd24,Fe 55 AN7258,FALSE,NA,1000,0.5,TRUE,Fe-55. EMERGENCY STOP: preamplifier not powered on before ramping up (never to be done again)
 DataTake_2026-10-26_11-38-58,W30-F11,ArDME8020_1.2bar_1cm,160/40,1421,460,580,NA,NA,1580,5.89,GridCoincd,GridCoincd25,Fe 55 AN7258,FALSE,NA,3288,4.5,TRUE,Fe-55. CAEN preampifier health check. 150-MHz analog oscilloscope maybe no longer working properly
 DataTake_2026-10-26_12-40-54,W30-F11,ArDME8020_1.2bar_1cm,160/40,1421,460,580,NA,NA,1580,8.05,GridCoincd,GridCoincd26,HamamatsuCu_12kV_anode current 1 uA_-21.52 V,FALSE,NA,1852,0.22,TRUE,"Hamamatsu 8-keV tube with  CAEN voltage-sensitive preamp, Ortec 450 research amplifier. Settings: Integrate OFF, Differentiate 10 us, Coarse Gain 10, Fine Gain 1.474. 50-Ohm input impedance on the analog oscilloscope (replaced with another one with same bandwidth)."
@@ -427,4 +427,5 @@ DataTake_2026-10-29_16-48-27,W30-F11,ArDME8020_1.2bar_1cm,160/40,1421,460,610,NA
 DataTake_2026-10-29_16-53-51,W30-F11,ArDME8020_1.2bar_1cm,160/40,1421,460,610,NA,NA,1710,5.89,MultiScan,Config299,Fe 55 AN7258,FALSE,NA,300,0.5,TRUE,
 DataTake_2026-10-29_16-59-14,W30-F11,ArDME8020_1.2bar_1cm,160/40,1421,460,610,NA,NA,1760,5.89,MultiScan,Config300,Fe 55 AN7258,FALSE,NA,300,0.5,TRUE,
 DataTake_2026-10-29_17-04-37,W30-F11,ArDME8020_1.2bar_1cm,160/40,1421,460,610,NA,NA,1810,5.89,MultiScan,Config301,Fe 55 AN7258,FALSE,NA,300,0.5,TRUE,
-DataTake_2026-10-30_14-54-18,W30-F11,ArDME8020_1.2bar_1cm,160/40,1421,430,580,NA,NA,1580,8.05,GhostScan,Ghost01,HamamatsuCu_12kV_-19.8V_Cu200umfilter_AmptekW2000umDiaphragm ,FALSE,NA,10800,0.2,TRUE,
+DataTake_2026-10-30_14-54-18,W30-F11,ArDME8020_1.2bar_1cm,160/40,1421,430,580,NA,NA,1580,8.05,GhostScan,Ghost04,HamamatsuCu_12kV_-19.8V_Cu200umfilter_AmptekW2000umDiaphragm ,FALSE,NA,10800,0.2,TRUE,
+DataTake_2026-11-04_13-29-07,W30-F11,ArDME8020_1.2bar_1cm,160/40,1412,430,580,NA,NA,1580,8.05,GhostScan,Ghost05,HamamatsuCu_12kV_-19.8V_Cu200umfilter_AmptekW2000umDiaphragm ,FALSE,NA,10800,0.2,TRUE,
