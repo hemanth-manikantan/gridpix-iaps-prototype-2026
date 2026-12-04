@@ -429,3 +429,10 @@ DataTake_2026-10-29_16-59-14,W30-F11,ArDME8020_1.2bar_1cm,160/40,1421,460,610,NA
 DataTake_2026-10-29_17-04-37,W30-F11,ArDME8020_1.2bar_1cm,160/40,1421,460,610,NA,NA,1810,5.89,MultiScan,Config301,Fe 55 AN7258,FALSE,NA,300,0.5,TRUE,
 DataTake_2026-10-30_14-54-18,W30-F11,ArDME8020_1.2bar_1cm,160/40,1421,430,580,NA,NA,1580,8.05,GhostScan,Ghost04,HamamatsuCu_12kV_-19.8V_Cu200umfilter_AmptekW2000umDiaphragm ,FALSE,NA,10800,0.2,TRUE,
 DataTake_2026-11-04_13-29-07,W30-F11,ArDME8020_1.2bar_1cm,160/40,1412,430,580,NA,NA,1580,8.05,GhostScan,Ghost05,HamamatsuCu_12kV_-19.8V_Cu200umfilter_AmptekW2000umDiaphragm ,FALSE,NA,10800,0.2,TRUE,
+DataTake_2026-11-09_16-28-27,W30-F11,ArDME8020_1.2bar_1cm,160/40,1412,0,0,NA,NA,0,5.89,GridCoincd,GridCoincd30,Fe 55 AN7258,FALSE,NA,,,,"From here until ‘STOP’: detector off, no source – attempts to restore the original pixel activation threshold with Hemanth connected via WhatsApp call (we observed noise)"
+DataTake_2026-11-09_16-31-20,W30-F11,ArDME8020_1.2bar_1cm,160/40,1412,0,0,NA,NA,0,5.89,GridCoincd,GridCoincd31,Fe 55 AN7258,FALSE,NA,,,,
+DataTake_2026-11-09_16-33-59,W30-F11,ArDME8020_1.2bar_1cm,160/40,1412,0,0,NA,NA,0,5.89,GridCoincd,GridCoincd32,Fe 55 AN7258,FALSE,NA,,,,
+DataTake_2026-11-09_16-37-22,W30-F11,ArDME8020_1.2bar_1cm,160/40,1412,0,0,NA,NA,0,5.89,GridCoincd,GridCoincd33,Fe 55 AN7258,FALSE,NA,,,,
+DataTake_2026-11-09_16-42-11,W30-F11,ArDME8020_1.2bar_1cm,160/40,1412,0,0,NA,NA,0,5.89,GridCoincd,GridCoincd34,Fe 55 AN7258,FALSE,NA,,,,STOP
+DataTake_2026-11-09_16-45-08,W30-F11,ArDME8020_1.2bar_1cm,160/40,1412,"430, 460",580,NA,NA,1580,5.89,GridCoincd,GridCoincd35,Fe 55 AN7258,FALSE,NA,,,,"Spectroscopic measurement of Iron-55 with Canberra 2005 preamp. @ 4.5 mV/pC, Silena 7611/L amplifier with fixed settings (ignored during calibration), Ortec Easy-MCA 8192-channel ADC"
+DataTake_2026-12-04_16-13-45,W30-F11,ArDME8020_1.2bar_1cm,160/40,1412,430,580,NA,NA,1580,8.05,Inclined,Inclined01,OxfCu_11kV_800uA_Ge333_40_200um,FALSE,NA,900,0.008,TRUE,Inclined +20° in the stage reference
