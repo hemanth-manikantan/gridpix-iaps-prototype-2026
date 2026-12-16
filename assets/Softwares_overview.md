@@ -48,14 +48,14 @@ DAQ software for Timepix3 developed by University of Bonn. The tpx3_gui in this 
 
 ---
 
-## 4. High Voltage — CAEN HV Module
+## 4. High Voltage — CAEN HV Module SY5527LC/A1526
 
 - GUI: **CAEN GECO2020**
   - Download: https://www.caen.it/products/GECO2020
   - Log in to the CAEN website with an **@inaf.it email address** to download.
 - Python control: the module accepts Python interface commands.
   - Install the **CAEN HV Wrapper Library** from https://caen.it/products/caen-hv-wrapper-library/
-  - Install the python binging from https://github.com/caenspa/py-caen-libs/tree/main
+  - Install the python binding from https://github.com/caenspa/py-caen-libs/tree/main
   - Example script to send and recieve commands from the HV unit are present in https://github.com/caenspa/py-caen-libs/tree/main/examples
 
 ---
@@ -78,6 +78,6 @@ DAQ software for Timepix3 developed by University of Bonn. The tpx3_gui in this 
 | FPGA firmware | `.bit` / `.mcs` | — | Bonn (or compile from source) |
 | FPGA flashing | Xilinx ISE 14.7 (iMPACT) | VirtualBox VM | AMD |
 | Gas flow | Bronkhorst FlowSuite | Windows | Microsoft Store |
-| HV supply | CAEN GECO2020 + Library | Windows / Linux | caen.it, GitHub |
+| Caen SY5527LC HV | CAEN GECO2020 + Library | Windows / Linux | caen.it, GitHub |
 | Digital oscilloscope | ? | Windows | Matteo |
 | Amptek | Legacy software | Windows | Fabio |
